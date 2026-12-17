@@ -18,7 +18,9 @@ latest_posts:
 ---
 
 
-**I am on the job market** for faculty and research scientist positions in academia or industry, starting in 2027-2028. [Curriculum vitae (PDF)](/assets/pdf/Le_Chang_CV.pdf)
+<p style="background: var(--global-code-bg-color); border-left: 3px solid var(--global-theme-color); padding: 0.6rem 0.9rem; border-radius: 0 4px 4px 0;">
+I am on the job market for tenure-track assistant professor positions in computational genetics and bioinformatics and related fields, starting in 2027–2028. <a href="/assets/pdf/Le_Chang_CV.pdf">Curriculum vitae (PDF)</a>
+</p>
 
 
 #### At a glance
